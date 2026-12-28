@@ -7,9 +7,8 @@
 - ⚡ Software developer on open-source energy access projects with [EnAccess](https://enaccess.org)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-05122A?style=flat&logo=vercel)](https://olivier-karera.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-05122A?style=flat)](https://www.linkedin.com/in/karera-olivier-69a7971bb/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-05122A?style=flat)](https://www.linkedin.com/in/karera-olivier)
 [![Email](https://img.shields.io/badge/Email-05122A?style=flat&logo=gmail)](mailto:kareraolivier@gmail.com)
-[![X](https://img.shields.io/badge/X-05122A?style=flat&logo=x)](https://x.com/olivierkarera)
 
 ## Featured projects
 
