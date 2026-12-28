@@ -1,57 +1,36 @@
-### Hi there 👋 I'm Olivier Karera 
+# Hi, I'm Olivier Karera 👋
 
-<h3>🛠 Language, tools and tech stacks</h3>
+**Software Developer in Kigali, Rwanda.** I have 5 years of experience building web applications and back-end services in TypeScript and Python.
 
-###
+- 💼 Software Developer at [Ried Berlin](https://www.ried-berlin.com), building Next.js front ends and the NestJS APIs behind them
+- 🌱 Building **Kumva Insights**, an IoT and AI platform that turns farm sensor data into advice, sent to farmers by SMS, USSD, voice and email
+- ⚡ Software developer on open-source energy access projects with [EnAccess](https://enaccess.org)
 
-<div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-05122A?style=flat&logo=vercel)](https://olivier-karera.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-05122A?style=flat)](https://www.linkedin.com/in/karera-olivier-69a7971bb/)
+[![Email](https://img.shields.io/badge/Email-05122A?style=flat&logo=gmail)](mailto:kareraolivier@gmail.com)
+[![X](https://img.shields.io/badge/X-05122A?style=flat&logo=x)](https://x.com/olivierkarera)
 
-  
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)&nbsp;
-![Next.js](https://img.shields.io/badge/-Nextjs-05122A?style=flat&logo=next.js)
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Express.js](https://img.shields.io/badge/-Express-05122A?style=flat&logo=express&logoColor=yellow)&nbsp;
-![Expo app](https://img.shields.io/badge/-Expo_app-05122A?style=flat&logo=expo)&nbsp;
-![React native](https://img.shields.io/badge/-React_native-05122A?style=flat&logo=react)&nbsp;
-![Nestjs](https://img.shields.io/badge/-Nestjs-05122A?style=flat&logo=nestjs&logoColor=red)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![Mysql](https://img.shields.io/badge/-Mysql-05122A?style=flat&logo=mysql)&nbsp;
-![Redux](https://img.shields.io/badge/-Redux-05122A?style=flat&logo=redux&logoColor=563D7C)&nbsp;
-![Eslint](https://img.shields.io/badge/-Eslint-05122A?style=flat&logo=eslint&logoColor=563D7C)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap)
-![Tailwind](https://img.shields.io/badge/-Tailwind-05122A?style=flat&logo=tailwindcss)&nbsp;
-![Vercel](https://img.shields.io/badge/-Vercel-05122A?style=flat&logo=vercel)&nbsp;
-![Netlify](https://img.shields.io/badge/-Netlify-05122A?style=flat&logo=netlify)&nbsp;
-![Figma](https://img.shields.io/badge/-Figma-05122A?style=flat&logo=figma)&nbsp;
+## Featured projects
 
-</div>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [VideoVault](https://github.com/kareraolivier/downloader-app) ([website](https://kareraolivier.github.io/downloader-app/)) | Free, local-first desktop video downloader for Windows, macOS and Linux | TypeScript, Tauri |
+| [Multi-agent RAG API](https://github.com/kareraolivier/learning-rag-system-with-multiple-agents) | Answers questions from your own PDFs using a pipeline of local AI agents | Python, FastAPI, LangGraph, Chroma, Ollama |
+| [AI Vacation Planner](https://github.com/kareraolivier/ai-vacation-planner) | Back end for an agent that plans trips using weather, maps and pricing tools | Python, FastAPI, LangGraph, MCP |
+| [Wavu](https://github.com/kareraolivier/wavu-whatsapp-broadcast) | Sends one WhatsApp message to many contacts from your own machine | TypeScript, Next.js |
+| [GitHub Profile Viewer](https://github.com/kareraolivier/GitHub-profile-viewer) ([demo](https://git-hub-profile-viewer-two.vercel.app)) | Helps recruiters look up developers and their repositories | TypeScript, React, Tailwind CSS |
 
-### Gist About Me
-- 🔭 I am a full-stack developer.
-- 🔭 I’m currently working as frontend developer at <a href="https://www.ried-berlin.com" target="blank"> Ried berlin. </a>
-- 🌱 I’m currently learning more on react and nest js
-- 👯 I’m looking to collaborate on different opensource project
-- 🤔 I’m looking for help in python(django)
-- 💬 Ask me about software development 
-- 📫 How to reach me: Kareraolivier@gmail.com
-- 👯 I don't miss the target, Here i can get manythings you might need, let's create a world full of wonders.
-- 📫Inbox me: <a href="kareraolivier@gmail.com">send me an email</a>
+## Tech stack
 
-<a target='_black' href="https://www.codewars.com/users/kareraolivier"><img src="https://www.codewars.com/users/kareraolivier/badges/micro"></a>
-[![Follow on Twitter](https://img.shields.io/badge/--twitter?label=Twitter&logo=Twitter&style=social)](https://twitter.com/kareraolivier) 
-[![Connect on LinkedIn](https://img.shields.io/badge/--linkedin?label=LinkedIn&logo=LinkedIn&style=social)](https://www.linkedin.com/in/karera-olivier-69a7971bb/) 
-[![Send me email](https://img.shields.io/badge/--gmail?label=Gmail&logo=Gmail&style=social)](mailto:kareraolivier@gmail.com) 
-[![See my resume](https://img.shields.io/badge/--resume?label=Resume&logo=resume&style=social)](#) 
-[![See my portfolio](https://img.shields.io/badge/--portfolio?label=Portfolio&logo=portfolio&style=social)](https://karera-olivier-me.netlify.app/)
-###
-<h3> :chart: &nbsp;GitHub Stats </h3>
+**Languages:** TypeScript, JavaScript, Python, HTML, CSS<br>
+**Front end:** React, Next.js, Angular, React Native, Redux, Tailwind CSS, Bootstrap, SCSS<br>
+**Back end:** NestJS, Express, FastAPI, REST, GraphQL, RabbitMQ<br>
+**Data and AI:** PostgreSQL, MySQL, InfluxDB, Ollama, LangGraph<br>
+**Testing and tools:** Jest, pytest, Docker, Git, Figma, Vercel, DigitalOcean
 
-![kareraolivier's GitHub stats](https://github-readme-stats.vercel.app/api?username=kareraolivier&?count_private=true&theme=radical&show_icons=true&show=reviews,prs_merged,prs_merged_percentage)
+## GitHub activity
 
-###
+![Olivier's GitHub activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kareraolivier&theme=github_dark)
 
- <div>
-   <a href="https://github.com/kareraolivier"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kareraolivier&theme=radical&hide_border=true"  width="680" height="200" alt="kareraolivier"/></a>  
- </div>
+[![Codewars](https://www.codewars.com/users/kareraolivier/badges/micro)](https://www.codewars.com/users/kareraolivier)
